@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Instagram Downloader API — ASDxTECH</title>
+<style>
+  body { font-family: system-ui, sans-serif; margin: 0; padding: 24px; background: #0f0f12; color: #f2f2f2; }
+  main { max-width: 640px; margin: 0 auto; }
+  h1 { font-size: 22px; margin: 0 0 4px; }
+  p { color: #b8b8c0; }
+  .ep { background: #1a1a20; border: 1px solid #2a2a33; border-radius: 12px; padding: 14px 16px; margin: 12px 0; }
+  code { color: #7ee2a8; word-break: break-all; }
+  .ep p { margin: 6px 0 0; font-size: 14px; }
+  footer { margin-top: 28px; color: #8a8a94; font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Instagram Downloader API</h1>
+  <p>Parameter-based API. Every endpoint needs your API key: header <code>x-api-key</code> or query <code>?key=</code>.</p>
+  <div class="ep"><code>GET /api/download?url=&lt;instagram link&gt;&amp;key=</code><p>Direct media links for a post, reel or TV video, with thumbnail, caption and author.</p></div>
+  <div class="ep"><code>GET /api/info?url=&lt;instagram link&gt;&amp;key=</code><p>Same post info without the media links.</p></div>
+  <div class="ep"><code>GET /api/health</code><p>API status. No key needed.</p></div>
+  <footer>Developer: Asad Rajar · ASDxTECH</footer>
+</main>
+</body>
+</html>

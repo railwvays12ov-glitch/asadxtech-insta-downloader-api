@@ -1,0 +1,7 @@
+{
+  "name": "insta-downloader-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Instagram downloader API for ASAD-HELL-MD",
+  "engines": { "node": ">=18" }
+}
